@@ -13,7 +13,7 @@ Q10 ) B
 Q11) B
 Q12 ) B
 Q13) B
-Q14) B
+Q14) Bs
 Q15) B
 Q16) B
 Q17) B
